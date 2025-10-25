@@ -12,6 +12,7 @@ class Child extends Parent {
 
     public final void displayMessag() {
         System.out.println("This is different method");
+        System.out.println("Thsdfse");
     }
 }
 
